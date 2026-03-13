@@ -1,0 +1,18 @@
+{
+  "extensionName": {
+    "message": "Chat Aura",
+    "description": "The public name of the extension."
+  },
+  "extensionShortName": {
+    "message": "Chat Aura",
+    "description": "Short name shown where interface space is limited."
+  },
+  "extensionDescription": {
+    "message": "Refine ChatGPT on the web with curated themes, typography controls, and focused visual polish for chatgpt.com.",
+    "description": "Description shown in Chrome surfaces and store-style listings."
+  },
+  "actionTitle": {
+    "message": "Open Chat Aura",
+    "description": "Tooltip shown for the extension action button."
+  }
+}

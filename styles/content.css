@@ -1,0 +1,24 @@
+:root {
+    --chat-aura-transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+html.chat-aura-enabled,
+body.chat-aura-enabled,
+body.chat-aura-enabled [class*='bg-token'],
+body.chat-aura-enabled [class*='border-token'],
+body.chat-aura-enabled [data-testid='conversation-turn'],
+body.chat-aura-enabled .user-message-bubble-color,
+body.chat-aura-enabled form[data-type='unified-composer'],
+body.chat-aura-enabled #prompt-textarea,
+body.chat-aura-enabled [data-testid='composer'] {
+    transition: var(--chat-aura-transition);
+}
+
+body.chat-aura-enabled ::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+body.chat-aura-enabled ::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+}

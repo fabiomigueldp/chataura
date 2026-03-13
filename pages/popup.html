@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Aura</title>
+    <link rel="icon" href="../assets/icons/icon-32.png" sizes="32x32" type="image/png">
+    <link rel="stylesheet" href="../styles/ui.css">
+    <link rel="stylesheet" href="../styles/popup.css">
+</head>
+<body class="popup-body">
+    <div class="ambient ambient--top"></div>
+    <div class="ambient ambient--bottom"></div>
+
+    <main class="app-shell app-shell--popup">
+        <section class="panel hero-panel">
+            <div class="brand-lockup">
+                <img class="brand-mark" src="../assets/logo-badge.svg" alt="Chat Aura logo">
+                <div class="brand-copy">
+                    <span class="eyebrow">Chrome extension</span>
+                    <h1>Chat Aura</h1>
+                    <p>Visual refinement for ChatGPT with disciplined scope, curated themes, and fast control from the toolbar.</p>
+                </div>
+            </div>
+            <div class="chip-row">
+                <span class="chip">chatgpt.com only</span>
+                <span class="chip">Chrome Sync</span>
+                <span class="chip">Manifest V3</span>
+            </div>
+        </section>
+
+        <section class="panel section-panel">
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">Presets</span>
+                    <h2>Curated looks</h2>
+                </div>
+                <span class="microcopy">Choose a baseline and then fine tune if needed.</span>
+            </div>
+            <div class="preset-grid preset-grid--compact" id="preset-grid"></div>
+        </section>
+
+        <section class="panel section-panel">
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">Quick controls</span>
+                    <h2>Fine tune</h2>
+                </div>
+                <span class="microcopy">Manual changes stay inside chatgpt.com.</span>
+            </div>
+
+            <div class="control-grid">
+                <label class="control" for="background-color">
+                    <span class="control__header">
+                        <span>
+                            <span class="control__label">Background</span>
+                            <span class="control__description">Primary surface for the ChatGPT interface.</span>
+                        </span>
+                    </span>
+                    <span class="color-field">
+                        <input id="background-color" type="color" value="#0F1327">
+                        <span class="color-field__value" id="background-color-value">#0F1327</span>
+                    </span>
+                </label>
+
+                <label class="control" for="bubble-color">
+                    <span class="control__header">
+                        <span>
+                            <span class="control__label">Accent bubble</span>
+                            <span class="control__description">Applied to user messages for stronger hierarchy.</span>
+                        </span>
+                    </span>
+                    <span class="color-field">
+                        <input id="bubble-color" type="color" value="#4F67FF">
+                        <span class="color-field__value" id="bubble-color-value">#4F67FF</span>
+                    </span>
+                </label>
+
+                <label class="control" for="font-family">
+                    <span class="control__header">
+                        <span>
+                            <span class="control__label">Typography</span>
+                            <span class="control__description">Switch the primary interface font stack.</span>
+                        </span>
+                    </span>
+                    <select class="select-control" id="font-family"></select>
+                </label>
+
+                <label class="control" for="bubble-radius">
+                    <span class="control__header">
+                        <span>
+                            <span class="control__label">Bubble radius</span>
+                            <span class="control__description">Adjust the roundness of user message bubbles.</span>
+                        </span>
+                        <span class="value-badge" id="bubble-radius-value">24px</span>
+                    </span>
+                    <span class="range-stack">
+                        <input class="range-control" id="bubble-radius" type="range" min="6" max="32" value="24">
+                        <span class="microcopy">Lower values feel sharper. Higher values feel softer.</span>
+                    </span>
+                </label>
+            </div>
+        </section>
+
+        <section class="panel preview-panel preview-panel--popup">
+            <div class="section-heading">
+                <div>
+                    <span class="section-kicker">Preview</span>
+                    <h2>Live sample</h2>
+                </div>
+                <button class="button button--ghost button--small" id="open-options" type="button">Open full settings</button>
+            </div>
+
+            <div class="preview-surface" id="preview-surface">
+                <div class="preview-header">
+                    <span class="preview-site">chatgpt.com</span>
+                    <span class="preview-badge">Live theme</span>
+                </div>
+
+                <div class="preview-message preview-message--assistant">
+                    <span class="preview-label">Assistant</span>
+                    <p>Summarize the proposal, highlight risks, and keep the layout calm.</p>
+                </div>
+
+                <div class="preview-message preview-message--user">
+                    <span class="preview-label">You</span>
+                    <p>Use a more refined theme and keep the extension limited to chatgpt.com.</p>
+                </div>
+
+                <div class="preview-footer">
+                    <span class="preview-stat" id="preview-font-label">Font: Default</span>
+                    <span class="preview-stat" id="preview-radius-label">Radius: 24px</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel footer-panel footer-panel--popup">
+            <div class="footer-panel__copy">
+                <span class="status-pill" id="save-status" data-tone="neutral" role="status" aria-live="polite">Ready</span>
+                <p class="microcopy">This extension applies visual changes only on https://chatgpt.com and stores settings in Chrome Sync.</p>
+            </div>
+            <div class="button-row">
+                <button class="button button--secondary" id="reset-settings" type="button">Reset</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="../scripts/extension/shared-config.js"></script>
+    <script src="../scripts/extension/popup.js"></script>
+</body>
+</html>

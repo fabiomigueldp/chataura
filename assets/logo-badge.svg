@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title desc">
+  <title id="title">Chat Aura badge</title>
+  <desc id="desc">A rounded square indigo badge with aura rings and a geometric hexagon mark.</desc>
+  <defs>
+    <linearGradient id="badgeGradient" x1="32" y1="28" x2="216" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3B357F"/>
+      <stop offset="1" stop-color="#2A2565"/>
+    </linearGradient>
+    <radialGradient id="badgeGlow" cx="0" cy="0" r="1" gradientTransform="translate(88 72) rotate(46) scale(158 148)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5B54B4" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#5B54B4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="badgeShadow" x="0" y="0" width="256" height="256" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#100C2B" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#badgeGradient)"/>
+  <rect width="256" height="256" rx="56" fill="url(#badgeGlow)"/>
+  <circle cx="128" cy="128" r="100" fill="none" stroke="#FFFFFF" stroke-opacity="0.15"/>
+  <circle cx="128" cy="128" r="100" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="7"/>
+  <circle cx="128" cy="128" r="74" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="9"/>
+  <g filter="url(#badgeShadow)" transform="translate(73 73) scale(4.58)">
+    <path d="M12 2 L20.66 7 V17 L12 22 L3.34 17 V7 Z M12 6 C12 9.3 9.3 12 6 12 C9.3 12 12 14.7 12 18 C12 14.7 14.7 12 18 12 C14.7 12 12 9.3 12 6 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+  </g>
+</svg>
